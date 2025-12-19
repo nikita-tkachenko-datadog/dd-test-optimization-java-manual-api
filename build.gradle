@@ -1,0 +1,19 @@
+plugins {
+    id 'java'
+    id("com.github.johnrengelman.shadow") version "8.1.1"
+}
+
+group = 'datadog.example'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation("com.datadoghq:dd-trace-api:1.57.0")
+}
+
+test {
+    useJUnitPlatform()
+}
